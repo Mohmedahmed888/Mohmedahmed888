@@ -1,7 +1,5 @@
-<h1 align="center">Mohamed Ahmed</h1>
 <p align="center">
-  <b>Cybersecurity Student · Penetration Testing & CTFs · Python / Full-Stack Developer</b><br>
-  Computer Science @ Egyptian Chinese University · Cairo, Egypt
+  <img src="./assets/header.svg" alt="Mohamed Ahmed: Cybersecurity Student, Pentesting, CTFs, Bug Bounty" width="100%" />
 </p>
 
 <p align="center">
