@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="250" viewBox="0 0 850 250" role="img" aria-label="Mohamed Ahmed — Cybersecurity Student, Pentesting, CTFs, Python Developer">
+  <style>
+    .bg { fill: #0d1117; }
+    .bar { fill: #161b22; }
+    .frame { fill: none; stroke: #30363d; }
+    .t { font-family: 'Courier New', Consolas, monospace; font-size: 18px; }
+    .p { fill: #3fb950; font-weight: bold; }
+    .c { fill: #e6edf3; }
+    .o { fill: #8b949e; }
+    .name { fill: #58a6ff; font-size: 30px; font-weight: bold; }
+    .acc { fill: #3fb950; }
+    .title { font-family: 'Courier New', Consolas, monospace; font-size: 13px; fill: #8b949e; }
+    .m { width: 0; animation: type var(--d) steps(var(--n)) var(--s) forwards; }
+    .f { opacity: 0; animation: show .01s linear var(--s) forwards; }
+    .cur { fill: #3fb950; opacity: 0; animation: show .01s linear 7.5s forwards, blink 1s steps(1) 7.5s infinite; }
+    .scan { fill: url(#sg); animation: scan 6s linear infinite; }
+    @keyframes type { to { width: var(--w); } }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes scan { from { transform: translateY(-60px); } to { transform: translateY(260px); } }
+  </style>
+  <defs>
+    <linearGradient id="sg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3fb950" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#3fb950" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c1"><rect class="m" x="20" y="50" height="30" style="--w:92px;--d:.6s;--n:8;--s:.4s"/></clipPath>
+    <clipPath id="c2"><rect class="m" x="20" y="80" height="40" style="--w:240px;--d:.9s;--n:13;--s:1.3s"/></clipPath>
+    <clipPath id="c3"><rect class="m" x="20" y="120" height="30" style="--w:155px;--d:.9s;--n:14;--s:2.5s"/></clipPath>
+    <clipPath id="c4"><rect class="m" x="20" y="150" height="30" style="--w:588px;--d:1.6s;--n:54;--s:3.6s"/></clipPath>
+    <clipPath id="c5"><rect class="m" x="20" y="180" height="30" style="--w:188px;--d:.8s;--n:17;--s:5.4s"/></clipPath>
+    <clipPath id="c6"><rect class="m" x="20" y="210" height="30" style="--w:362px;--d:1s;--n:33;--s:6.4s"/></clipPath>
+    <clipPath id="win"><rect x="1" y="1" width="848" height="248" rx="10"/></clipPath>
+  </defs>
+
+  <rect class="bg" x="1" y="1" width="848" height="248" rx="10"/>
+  <path class="bar" d="M11 1h828a10 10 0 0 1 10 10v25H1V11A10 10 0 0 1 11 1z"/>
+  <circle cx="22" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="18" r="6" fill="#27c93f"/>
+  <text class="title" x="425" y="23" text-anchor="middle">mata888@kali: ~</text>
+
+  <g class="t">
+    <text x="24" y="70" clip-path="url(#c1)"><tspan class="p">$ </tspan><tspan class="c">whoami</tspan></text>
+    <text class="f name" x="24" y="108" clip-path="url(#c2)" style="--s:1.3s">Mohamed Ahmed</text>
+    <text x="24" y="140" clip-path="url(#c3)"><tspan class="p">$ </tspan><tspan class="c">cat role.txt</tspan></text>
+    <text class="f o" x="24" y="170" clip-path="url(#c4)" style="--s:3.6s">Cybersecurity Student · Pentesting · CTFs · Bug Bounty</text>
+    <text x="24" y="200" clip-path="url(#c5)"><tspan class="p">$ </tspan><tspan class="c">./status --open</tspan></text>
+    <text class="f acc" x="24" y="230" clip-path="url(#c6)" style="--s:6.4s">[+] Open to junior security roles</text>
+  </g>
+  <rect class="cur" x="390" y="215" width="10" height="20"/>
+
+  <g clip-path="url(#win)"><rect class="scan" x="0" y="0" width="850" height="60"/></g>
+  <rect class="frame" x="1" y="1" width="848" height="248" rx="10"/>
+</svg>
